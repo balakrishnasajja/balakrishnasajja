@@ -1,83 +1,53 @@
-<h1 align="center">Hello, fellow coders 👋, I'm Balakrishna S</h1>
+# Hi, I'm Balakrishna S (Krish) 👋
 
-<h3 align="center">An enthusiastic Software developer</h3>
-<p align="center">
-  <img alt="Coding" width="400" src="https://miro.medium.com/v2/resize:fit:720/1*IRGHmiGsa16stedQvIaZfw.gif">
-</p>
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=balakrishnasajja&label=Profile%20views&color=0e75b6&style=flat" alt="balakrishnasajja" />
-</div>
+**Backend & AI Engineer | Laravel, Node.js, MongoDB | SDE II at Vahmine Technologies | Bengaluru, India**
 
-Software Development Engineer | Backend Engineer | API & System Design Enthusiast
+🟢 **Open to Backend Developer and Software Engineer roles** (on-site, hybrid or remote). Reach me on [LinkedIn](https://www.linkedin.com/in/balakrishnasajja/).
 
-💼 Software Development Engineer with 2.5+ years of experience building scalable backend systems, REST APIs, workflow automation platforms, and enterprise-grade integrations.
+- 3+ years building REST APIs and business applications with Laravel and Node.js
+- Currently working on AI integration and token optimisation
+- JWT authentication, RBAC, MFA, webhooks and SQL optimisation
 
-Currently working on secure, high-performance applications using Node.js, Express.js, PHP, Laravel, MySQL, MongoDB, Redis, and Docker.
+## Experience
 
-## 🚀 About Me
+**Vahmine Technologies**, Bengaluru
 
-- 💼 Software Development Engineer at Toolyt
-- 🔥 2.5+ years of experience in Backend Development
-- 🏗️ Building scalable APIs and business automation systems
-- 🔐 Experienced in JWT Authentication, RBAC, MFA, Webhooks, and Security
-- 📈 Optimized SQL queries and backend services, improving performance by 30%
-- 🌱 Currently learning:
-  - Node.js Advanced Concepts
-  - React.js
-  - Docker & Kubernetes
-  - Microservices
-  - System Design
-  - AWS Cloud
+- **SDE II, Backend & AI** (Oct 2026 – present): **Dale**, an AI-powered platform for personalised, interactive product demos. I've worked on lead scoring and Deal Rooms.
+- **SDE I, Backend** (Nov 2025 – Sep 2026): Node.js and MongoDB on Toolyt.
+- **Software Developer, Backend** (Oct 2023 – Oct 2025): Laravel modules, REST APIs and business workflows for Toolyt, a mobile-first sales enablement and CRM platform.
 
+**EasyEcom**, Backend Intern (Mar – Jul 2023): integrated seller APIs for Meesho, Myntra, Shopify, WooCommerce and others, with order processing over webhooks and REST.
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1HdQNDpZcFI7nzUTx0vk_PQ1OP3dEL09Q/view?usp=drivesdk](https://drive.google.com/file/d/1HdQNDpZcFI7nzUTx0vk_PQ1OP3dEL09Q/view?usp=drivesdk)
+**EDQI**, Data Analyst Intern (Aug – Oct 2022): SQL, PostgreSQL and ETL workflows.
 
-- 🧾 Publications 1. [“Small Changes, Big Impact: Strategies for Tracking, Reducing, and Reusing Plastic Waste in Everyday Life”](https://www.ijrar.org/viewfull.php?&p_id=IJRAR23B2369)   2.["IOT in Improving the Standards of Food and Farming"](https://ijercse.com/viewabstract.php?id=15965&volume=Volume9&issue=Issue7)
+## Selected projects
 
-- ⚡ Fact **"Tech enthusiast from India, coding dreams into reality."**
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [FormatX](https://github.com/balakrishnasajja/formatx) ([live](https://formatx-sable.vercel.app)) | Detects, validates, formats and converts data and code, entirely in the browser | React, TypeScript, Web Workers, Vitest |
+| [Contact Management API](https://github.com/balakrishnasajja/contact-management-backend) | REST API with JWT authentication and contact CRUD | Node.js, Express, MongoDB |
+| [Cyber Cafe Management System](https://github.com/balakrishnasajja/Cyber-cafe-management-system) | Manages users, cabin allocation, usage and billing | PHP, MySQL |
 
+## Tech stack
 
+- **Backend:** PHP, Laravel, Node.js, Express, REST APIs
+- **Databases:** MySQL, MongoDB, PostgreSQL, Redis
+- **Also:** Python, JavaScript, TypeScript, React
+- **Tools:** Docker, Nginx, Git, Postman, Jira
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_.krii__shna._) 
+## Currently learning
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/balakrishna-s-564922221/) 
+Advanced Node.js, system design, microservices and AWS.
 
-[![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/balakri91769472) 
+## Education
 
-[![Codepen](https://img.shields.io/badge/Codepen-000000?style=for-the-badge&logo=codepen&logoColor=white)](https://codepen.io/balakrishnasajja) 
+B.E. in Information Science Engineering, Dayananda Sagar Academy of Technology and Management (2019 – 2023), CGPA 8.73/10
 
-[![Dev](https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/balakrishnasajja) 
+## Publications
 
-[![portfolio](https://img.shields.io/badge/my_portfolio-000?style=for-the-badge&logo=ko-fi&logoColor=white)](https://mypfolio.pages.dev/)
+- [Small Changes, Big Impact: Strategies for Tracking, Reducing, and Reusing Plastic Waste in Everyday Life](https://www.ijrar.org/viewfull.php?&p_id=IJRAR23B2369) (IJRAR)
+- [IOT in Improving the Standards of Food and Farming](https://ijercse.com/viewabstract.php?id=15965&volume=Volume9&issue=Issue7) (IJERCSE)
 
+## Get in touch
 
-# 💻 Tech Stack:
-# 💻 Tech Stack:
-
-![Node.js](https://img.shields.io/badge/node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/mongodb-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white)
-![Git](https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
-
-
-
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-
-
-
+[Portfolio](https://balakrishnas.netlify.app) · [LinkedIn](https://www.linkedin.com/in/balakrishnasajja/)
