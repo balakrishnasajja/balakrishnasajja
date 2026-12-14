@@ -1,53 +1,52 @@
-# Hi, I'm Balakrishna S (Krish) 👋
+<p align="center">
+  <img width="100%" alt="Balakrishna S, Backend and AI Engineer" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=210&section=header&text=Balakrishna%20S&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Backend%20and%20AI%20Engineer%20%7C%20Bengaluru%2C%20India&descSize=18&descAlignY=58" />
+</p>
 
-**Backend & AI Engineer | Laravel, Node.js, MongoDB | SDE II at Vahmine Technologies | Bengaluru, India**
+<p align="center">
+  <img alt="SDE II at Vahmine Technologies. Laravel, Node.js, MongoDB. REST APIs and LLM integration." src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=640&lines=SDE+II+%40+Vahmine+Technologies;Laravel+%7C+Node.js+%7C+MongoDB;REST+APIs+and+LLM+integration;Open+to+backend+roles" />
+</p>
 
-🟢 **Open to Backend Developer and Software Engineer roles** (on-site, hybrid or remote). Reach me on [LinkedIn](https://www.linkedin.com/in/balakrishnasajja/).
+<p align="center">
+  <a href="https://www.linkedin.com/in/balakrishnasajja/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" /></a>
+  <a href="https://balakrishnas.netlify.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Visit-111111?style=for-the-badge&logo=netlify&logoColor=white" /></a>
+  <img alt="Open to work" src="https://img.shields.io/badge/Open_to_work-On--site_%7C_Hybrid_%7C_Remote-2EA043?style=for-the-badge" />
+</p>
 
-- 3+ years building REST APIs and business applications with Laravel and Node.js
-- Currently working on AI integration and token optimisation
-- JWT authentication, RBAC, MFA, webhooks and SQL optimisation
+## 👨‍💻 About me
 
-## Experience
+Hi, I'm Krish 👋 I have 3+ years of experience building REST APIs and business applications.
 
-**Vahmine Technologies**, Bengaluru
+- 🔭 Working on **AI integration and token optimisation** at Vahmine Technologies
+- 🔐 Comfortable with JWT authentication, RBAC, MFA, webhooks and SQL optimisation
+- 🌱 Learning advanced Node.js, system design, microservices and AWS
+- 🎯 Open to **Backend Developer** and **Software Engineer** roles
 
-- **SDE II, Backend & AI** (Oct 2026 – present): **Dale**, an AI-powered platform for personalised, interactive product demos. I've worked on lead scoring and Deal Rooms.
-- **SDE I, Backend** (Nov 2025 – Sep 2026): Node.js and MongoDB on Toolyt.
-- **Software Developer, Backend** (Oct 2023 – Oct 2025): Laravel modules, REST APIs and business workflows for Toolyt, a mobile-first sales enablement and CRM platform.
+## 🛠️ Tech stack
 
-**EasyEcom**, Backend Intern (Mar – Jul 2023): integrated seller APIs for Meesho, Myntra, Shopify, WooCommerce and others, with order processing over webhooks and REST.
+<p align="center">
+  <img alt="PHP, Laravel, Node.js, Express, JavaScript, TypeScript, Python, React" src="https://skillicons.dev/icons?i=php,laravel,nodejs,express,js,ts,py,react&theme=dark" />
+</p>
+<p align="center">
+  <img alt="MySQL, MongoDB, PostgreSQL, Redis, Docker, Nginx, Git, Postman" src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,redis,docker,nginx,git,postman&theme=dark" />
+</p>
 
-**EDQI**, Data Analyst Intern (Aug – Oct 2022): SQL, PostgreSQL and ETL workflows.
+## 💼 Experience
 
-## Selected projects
-
-| Project | What it does | Built with |
+| When | Role | Focus |
 | --- | --- | --- |
-| [FormatX](https://github.com/balakrishnasajja/formatx) ([live](https://formatx-sable.vercel.app)) | Detects, validates, formats and converts data and code, entirely in the browser | React, TypeScript, Web Workers, Vitest |
-| [Contact Management API](https://github.com/balakrishnasajja/contact-management-backend) | REST API with JWT authentication and contact CRUD | Node.js, Express, MongoDB |
-| [Cyber Cafe Management System](https://github.com/balakrishnasajja/Cyber-cafe-management-system) | Manages users, cabin allocation, usage and billing | PHP, MySQL |
+| Oct 2026 – now | **SDE II, Backend & AI**, Vahmine | Dale: lead scoring, Deal Rooms, AI integration |
+| Nov 2025 – Sep 2026 | **SDE I, Backend**, Vahmine | Node.js and MongoDB on Toolyt |
+| Oct 2023 – Oct 2025 | **Software Developer**, Vahmine | Laravel APIs and workflows for Toolyt CRM |
+| Mar – Jul 2023 | **Backend Intern**, EasyEcom | Marketplace API and webhook integrations |
+| Aug – Oct 2022 | **Data Analyst Intern**, EDQI | SQL, PostgreSQL and ETL workflows |
 
-## Tech stack
+## 🎓 Education and publications
 
-- **Backend:** PHP, Laravel, Node.js, Express, REST APIs
-- **Databases:** MySQL, MongoDB, PostgreSQL, Redis
-- **Also:** Python, JavaScript, TypeScript, React
-- **Tools:** Docker, Nginx, Git, Postman, Jira
-
-## Currently learning
-
-Advanced Node.js, system design, microservices and AWS.
-
-## Education
-
-B.E. in Information Science Engineering, Dayananda Sagar Academy of Technology and Management (2019 – 2023), CGPA 8.73/10
-
-## Publications
+**B.E. in Information Science Engineering**, Dayananda Sagar Academy of Technology and Management (2019 – 2023), CGPA 8.73/10
 
 - [Small Changes, Big Impact: Strategies for Tracking, Reducing, and Reusing Plastic Waste in Everyday Life](https://www.ijrar.org/viewfull.php?&p_id=IJRAR23B2369) (IJRAR)
 - [IOT in Improving the Standards of Food and Farming](https://ijercse.com/viewabstract.php?id=15965&volume=Volume9&issue=Issue7) (IJERCSE)
 
-## Get in touch
-
-[Portfolio](https://balakrishnas.netlify.app) · [LinkedIn](https://www.linkedin.com/in/balakrishnasajja/)
+<p align="center">
+  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=100&section=footer" />
+</p>
